@@ -3,9 +3,9 @@ name = "dc-speedashing-bot"
 version = "0.1.0"
 description = "Add your description here"
 readme = "README.md"
-requires-python = ">=3.9, <3.10"
+requires-python = ">=3.13, <3.14"
 dependencies = [
-    "py-cord==2.0.0b7",
+    "py-cord==2.8.1",
     "psutil==5.9.0",
     "timeago==1.0.13",
     "srcomapi==0.3.3",

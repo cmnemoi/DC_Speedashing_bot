@@ -20,12 +20,20 @@ class HTTPSession(aiohttp.ClientSession):
             self.close()
 
 
-session = HTTPSession()
+_session = None
+
+
+def get_session():
+    """ aiohttp needs a running event loop to create a session: wait for the first request. """
+    global _session
+    if _session is None:
+        _session = HTTPSession()
+    return _session
 
 
 @cache.async_cache()
 async def query(url, method="get", res_method="text", *args, **kwargs):
-    async with getattr(session, method.lower())(url, *args, **kwargs) as res:
+    async with getattr(get_session(), method.lower())(url, *args, **kwargs) as res:
         return await getattr(res, res_method)()
 
 

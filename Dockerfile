@@ -1,4 +1,4 @@
-FROM python:3.9-alpine
+FROM python:3.13-alpine
 LABEL maintainer="Evian <Evian#6930>"
 
 LABEL build_date="2022-02-19"

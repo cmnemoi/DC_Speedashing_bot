@@ -2,7 +2,7 @@
 
 A bot for the Dead Cells Speedrunning discord bot created from [AlexFlipnote](https://github.com/AlexFlipnote/) [discord_bot.py](https://github.com/AlexFlipnote/discord_bot.py)
 
-**Stack : Python 3.9, Docker, OVH Bare Metal Cloud**
+**Stack : Python 3.13, Docker, OVH Bare Metal Cloud**
 
 # Setup
  * Clone the repo : `git clone https://github.com/cmmm976/DC_Speedashing_bot`
